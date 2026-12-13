@@ -1182,9 +1182,9 @@ http://mag.trexlive.me:80/play/live.php?mac=A0%3ABB%3A3E%3A42%3AA2%3A9C&stream=1
 #EXTVLCOPT:http-referrer=http://mag.trexlive.me:80/c/c/
 #EXTVLCOPT:http-cookie=mac=A0:BB:3E:42:A2:9C; stb_lang=en; timezone=GMT
 http://mag.trexlive.me:80/play/live.php?mac=A0%3ABB%3A3E%3A42%3AA2%3A9C&stream=1531199&extension=ts&play_token=jBQaOrOAhE
-#EXTINF:-1 tvg-logo="https://imgur.com/79g2kMA.png" group-title="Kids" http-user-agent="Mozilla/5.0" http-referrer="http://mag.trexlive.me:80/c/c/" referrer="http://mag.trexlive.me:80/c/c/",DISCOVERY KIDS HINDI
-#EXTGRP:Kids
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=http://mag.trexlive.me:80/c/c/
+#EXTINF:-1 tvg-id="4250656" tvg-name="South Africa Vs Bangladesh" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="Cricket",ENG | South Africa Vs Bangladesh
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
 #EXTVLCOPT:http-cookie=mac=A0:BB:3E:42:A2:9C; stb_lang=en; timezone=GMT
-http://mag.trexlive.me:80/play/live.php?mac=A0%3ABB%3A3E%3A42%3AA2%3A9C&stream=1528603&extension=ts&play_token=FKGunWDxMg
+https://bd-mc-vod.fancode.com/mumbai/4250656_english_hls_728aca479034161_1ta-di_h264/index.m3u8
+
